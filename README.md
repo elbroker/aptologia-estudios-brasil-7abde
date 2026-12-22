@@ -1,4 +1,4 @@
-# Estudios de vivienda: Brasil (1585 estudios abiertos de Aptología)
+# Estudios de vivienda: Brasil (1586 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-brasil-7abde/
 
@@ -707,6 +707,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Florianópolis (Brasil) vs Valdivia (Chile): Valdivia (Chile) es 1,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-7abde/comparar-venta-florianopolis-br-vs-valdivia-cl.html) | <https://www.aptologia.com/estudios/comparar-venta-florianopolis-br-vs-valdivia-cl> |
 | [Venta en Florianópolis (Brasil) vs Villa Alemana (Chile): Florianópolis (Brasil) es 2,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-7abde/comparar-venta-florianopolis-br-vs-villa-alemana-cl.html) | <https://www.aptologia.com/estudios/comparar-venta-florianopolis-br-vs-villa-alemana-cl> |
 | [Venta en Florianópolis (Brasil) vs West Vancouver (Canadá): West Vancouver (Canadá) es 9,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-7abde/comparar-venta-florianopolis-br-vs-west-vancouver-ca.html) | <https://www.aptologia.com/estudios/comparar-venta-florianopolis-br-vs-west-vancouver-ca> |
+| [Venta en Florianópolis (Brasil) vs Zapopan (México): Zapopan (México) es 1,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-7abde/comparar-venta-florianopolis-br-vs-zapopan-mx.html) | <https://www.aptologia.com/estudios/comparar-venta-florianopolis-br-vs-zapopan-mx> |
 | [Venta en Florianópolis (Brasil) vs Óbidos (Portugal): Óbidos (Portugal) es 2,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-7abde/comparar-venta-florianopolis-br-vs-obidos-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-florianopolis-br-vs-obidos-pt> |
 | [Venta en Fortaleza (Brasil) vs Fundão (Portugal): Fortaleza (Brasil) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-7abde/comparar-venta-fortaleza-br-vs-fundao-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-fortaleza-br-vs-fundao-pt> |
 | [Venta en Fortaleza (Brasil) vs Funes (Argentina): Funes (Argentina) es 2,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-7abde/comparar-venta-fortaleza-br-vs-funes-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-fortaleza-br-vs-funes-ar> |
