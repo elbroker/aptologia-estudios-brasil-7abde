@@ -1,4 +1,4 @@
-# Estudios de vivienda: Brasil (3238 estudios abiertos de Aptología)
+# Estudios de vivienda: Brasil (3239 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-brasil-7abde/
 
@@ -83,6 +83,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Atibaia (Brasil) vs Strasbourg (Francia): Strasbourg (Francia) es 1,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-7abde/comparar-venta-atibaia-br-vs-strasbourg-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-atibaia-br-vs-strasbourg-fr> |
 | [Venta en Atibaia (Brasil) vs Surrey (Canadá): Surrey (Canadá) es 4,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-7abde/comparar-venta-atibaia-br-vs-surrey-ca.html) | <https://www.aptologia.com/estudios/comparar-venta-atibaia-br-vs-surrey-ca> |
 | [Venta en Atibaia (Brasil) vs Tandil (Argentina): Atibaia (Brasil) es 1,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-7abde/comparar-venta-atibaia-br-vs-tandil-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-atibaia-br-vs-tandil-ar> |
+| [Venta en Atibaia (Brasil) vs Tigre (Argentina): Tigre (Argentina) es 2,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-7abde/comparar-venta-atibaia-br-vs-tigre-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-atibaia-br-vs-tigre-ar> |
 | [Venta en Atibaia (Brasil) vs Torres Vedras (Portugal): Torres Vedras (Portugal) es 3,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-7abde/comparar-venta-atibaia-br-vs-torres-vedras-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-atibaia-br-vs-torres-vedras-pt> |
 | [Venta en Atibaia (Brasil) vs Tours (Francia): Tours (Francia) es 1,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-7abde/comparar-venta-atibaia-br-vs-tours-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-atibaia-br-vs-tours-fr> |
 | [Venta en Atibaia (Brasil) vs Vernon (Canadá): Vernon (Canadá) es 3,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-7abde/comparar-venta-atibaia-br-vs-vernon-ca.html) | <https://www.aptologia.com/estudios/comparar-venta-atibaia-br-vs-vernon-ca> |
