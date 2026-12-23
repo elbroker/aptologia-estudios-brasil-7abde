@@ -1,4 +1,4 @@
-# Estudios de vivienda: Brasil (3237 estudios abiertos de Aptología)
+# Estudios de vivienda: Brasil (3238 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-brasil-7abde/
 
@@ -709,6 +709,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Canoas (Brasil) vs Madalena (Portugal): Madalena (Portugal) es 6,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-7abde/comparar-venta-canoas-br-vs-madalena-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-canoas-br-vs-madalena-pt> |
 | [Venta en Canoas (Brasil) vs Mar Azul (Argentina): Mar Azul (Argentina) es 1,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-7abde/comparar-venta-canoas-br-vs-mar-azul-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-canoas-br-vs-mar-azul-ar> |
 | [Venta en Canoas (Brasil) vs Marseille (Francia): Marseille (Francia) es 3,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-7abde/comparar-venta-canoas-br-vs-marseille-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-canoas-br-vs-marseille-fr> |
+| [Venta en Canoas (Brasil) vs Moita (Portugal): Moita (Portugal) es 3,6 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-7abde/comparar-venta-canoas-br-vs-moita-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-canoas-br-vs-moita-pt> |
 | [Venta en Canoas (Brasil) vs Montevideo (Uruguay): Montevideo (Uruguay) es 2,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-7abde/comparar-venta-canoas-br-vs-montevideo-uy.html) | <https://www.aptologia.com/estudios/comparar-venta-canoas-br-vs-montevideo-uy> |
 | [Venta en Canoas (Brasil) vs Málaga (España): Málaga (España) es 4,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-7abde/comparar-venta-canoas-br-vs-malaga-es.html) | <https://www.aptologia.com/estudios/comparar-venta-canoas-br-vs-malaga-es> |
 | [Venta en Canoas (Brasil) vs Mérignac (Francia): Mérignac (Francia) es 3,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-7abde/comparar-venta-canoas-br-vs-merignac-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-canoas-br-vs-merignac-fr> |
