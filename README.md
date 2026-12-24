@@ -1,4 +1,4 @@
-# Estudios de vivienda: Brasil (4946 estudios abiertos de Aptología)
+# Estudios de vivienda: Brasil (4947 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-brasil-7abde/
 
@@ -2402,6 +2402,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Gravataí (Brasil) vs Prince George (Canadá): Prince George (Canadá) es 4,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-7abde/comparar-venta-gravatai-br-vs-prince-george-ca.html) | <https://www.aptologia.com/estudios/comparar-venta-gravatai-br-vs-prince-george-ca> |
 | [Venta en Gravataí (Brasil) vs Pucón (Chile): Pucón (Chile) es 3,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-7abde/comparar-venta-gravatai-br-vs-pucon-cl.html) | <https://www.aptologia.com/estudios/comparar-venta-gravatai-br-vs-pucon-cl> |
 | [Venta en Gravataí (Brasil) vs Puerto Montt (Chile): Puerto Montt (Chile) es 2,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-7abde/comparar-venta-gravatai-br-vs-puerto-montt-cl.html) | <https://www.aptologia.com/estudios/comparar-venta-gravatai-br-vs-puerto-montt-cl> |
+| [Venta en Gravataí (Brasil) vs Punta Cana (República Dominicana): Punta Cana (República Dominicana) es 2,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-7abde/comparar-venta-gravatai-br-vs-punta-cana-do.html) | <https://www.aptologia.com/estudios/comparar-venta-gravatai-br-vs-punta-cana-do> |
 | [Venta en Gravataí (Brasil) vs Punta del Este (Uruguay): Punta del Este (Uruguay) es 6,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-7abde/comparar-venta-gravatai-br-vs-punta-del-este-uy.html) | <https://www.aptologia.com/estudios/comparar-venta-gravatai-br-vs-punta-del-este-uy> |
 | [Venta en Gravataí (Brasil) vs Quilmes (Argentina): Quilmes (Argentina) es 1,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-7abde/comparar-venta-gravatai-br-vs-quilmes-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-gravatai-br-vs-quilmes-ar> |
 | [Venta en Gravataí (Brasil) vs Quimper (Francia): Quimper (Francia) es 3,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-7abde/comparar-venta-gravatai-br-vs-quimper-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-gravatai-br-vs-quimper-fr> |
