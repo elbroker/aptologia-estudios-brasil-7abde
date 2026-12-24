@@ -1,4 +1,4 @@
-# Estudios de vivienda: Brasil (5921 estudios abiertos de Aptología)
+# Estudios de vivienda: Brasil (5922 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-brasil-7abde/
 
@@ -2036,6 +2036,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Curitiba (Brasil) vs North Vancouver (Canadá): North Vancouver (Canadá) es 3,2 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-7abde/comparar-venta-curitiba-br-vs-north-vancouver-ca.html) | <https://www.aptologia.com/estudios/comparar-venta-curitiba-br-vs-north-vancouver-ca> |
 | [Venta en Curitiba (Brasil) vs Odemira (Portugal): Odemira (Portugal) es 1,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-7abde/comparar-venta-curitiba-br-vs-odemira-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-curitiba-br-vs-odemira-pt> |
 | [Venta en Curitiba (Brasil) vs Odivelas (Portugal): Odivelas (Portugal) es 1,8 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-7abde/comparar-venta-curitiba-br-vs-odivelas-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-curitiba-br-vs-odivelas-pt> |
+| [Venta en Curitiba (Brasil) vs Olhão (Portugal): Olhão (Portugal) es 2,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-7abde/comparar-venta-curitiba-br-vs-olhao-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-curitiba-br-vs-olhao-pt> |
 | [Venta en Curitiba (Brasil) vs Oliveira do Bairro (Portugal): Oliveira do Bairro (Portugal) es 1,1 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-7abde/comparar-venta-curitiba-br-vs-oliveira-do-bairro-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-curitiba-br-vs-oliveira-do-bairro-pt> |
 | [Venta en Curitiba (Brasil) vs Palencia (España): Curitiba (Brasil) es 1,4 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-7abde/comparar-venta-curitiba-br-vs-palencia-es.html) | <https://www.aptologia.com/estudios/comparar-venta-curitiba-br-vs-palencia-es> |
 | [Venta en Curitiba (Brasil) vs Palmela (Portugal): Palmela (Portugal) es 1,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-7abde/comparar-venta-curitiba-br-vs-palmela-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-curitiba-br-vs-palmela-pt> |
